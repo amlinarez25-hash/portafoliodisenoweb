@@ -1,0 +1,336 @@
+body {
+    background-color: rgb(93, 93, 19);
+}
+
+.navbar {
+    padding-top: 10px;
+    padding-bottom: 10px;
+    background-color: #db74b6 !important;
+}
+
+#header a {
+    color: white;
+
+}
+
+#intro {
+    background-color: #471967;
+    padding-top: 40px;
+
+}
+
+
+.rum-raisin-regular {
+    font-family: "Rum Raisin", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+#camara {
+    background: url("../img/fondito.png") no-repeat center top;
+    background-size: cover;
+    height: 900px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.flash {
+    height: 450px;
+    width: auto;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+}
+
+.titulos {
+    color: white;
+}
+
+.titulos h1 {
+    font-size: 200px;
+}
+
+#bienvenidos {
+    background-color: #471967;
+    padding-top: 10px;
+    padding-bottom: 0px;
+}
+
+.rosita {
+    color: #f18dcc;
+}
+
+.titulorosita {
+    font-size: 150px;
+    color: #f18dcc;
+}
+
+.parrafos {
+    font-size: 25px;
+    color: white;
+}
+
+#cards {
+    background-color: #a544a2;
+    padding: 80px;
+}
+
+.fondocard {
+    background-color: #471967;
+    padding: 50px;
+    border-radius: 200px;
+    color: white;
+}
+
+.fotos_botones {
+    height: 250px;
+    width: auto;
+}
+
+#cards a {
+    background-color: #f18dcc;
+    border: none;
+}
+
+#footer {
+    padding-top: 40px;
+    padding-bottom: 30px;
+    background-color: #db74b6 !important;
+}
+
+#footer a {
+    color: white;
+
+}
+
+.iconos {
+    color: white;
+    font-size: 15px;
+    border-radius: 100px;
+    padding-left: 7px;
+    padding-right: 7px;
+    padding-bottom: 4px;
+    padding-top: 4px;
+    margin-right: 10px;
+}
+
+.blanco {
+    color: white;
+}
+
+#aboutme1 {
+    background: url("../img/fondoaboutme.png");
+    background-size: cover;
+    height: 350px;
+    position: relative;
+    padding: 20px;
+}
+
+.imagensentada {
+    height: 300px !important;
+    width: auto;
+
+}
+
+.tituloabout {
+    font-size: 200px;
+    padding-top: 40px;
+}
+
+
+.navbar2 {
+    padding-top: 10px;
+    padding-bottom: 10px;
+    background-color: #471967 !important;
+}
+
+#quiensoy {
+    background-color: #eed3ff;
+    padding: 40px;
+}
+
+.quien {
+    color: #471967;
+    font-size: 80px;
+}
+
+.pquien {
+    color: #a544a2;
+    font-size: 30px;
+}
+
+#tecnicas {
+    background-color: #eed3ff;
+    padding: 10xp;
+}
+
+.adobe {
+    background-color: #a544a2;
+    border-radius: 30px;
+    padding: 20px;
+}
+
+.imagenadobe {
+    height: 100px;
+    width: auto;
+}
+
+#blandas {
+    background-color: #eed3ff;
+    padding: 70px;
+}
+
+.moradoo {
+    color: #471967;
+}
+
+#blandas i {
+    font-size: 50px;
+}
+
+.fondocard2 {
+    background-color: #a544a2;
+    padding: 70px;
+    border-radius: 200px;
+    color: white;
+}
+
+#education {
+    background-color: #eed3ff;
+    padding: 10px;
+}
+
+#education i {
+    font-size: 30px;
+    color: #471967;
+    padding-right: 20px;
+}
+
+.educate {
+    font-size: 40px;
+}
+
+.pquien2 {
+    color: #a544a2;
+    font-size: 20px;
+}
+
+#footer2 {
+    padding-top: 40px;
+    padding-bottom: 30px;
+    background-color: #471967 !important;
+}
+
+.tituloproyectos {
+    font-size: 150px;
+    padding-top: 60px;
+}
+
+#proyectos1 {
+    background: url("../img/fondoproyectos.png");
+    background-size: cover;
+    height: 350px;
+    position: relative;
+    padding: 20px;
+}
+
+.navbar3 {
+    padding-top: 10px;
+    padding-bottom: 10px;
+    background-color: #fc99c5 !important;
+    color: #471967 !important;
+}
+
+#introproyectos {
+    background-color: #a544a2;
+    padding: 60px;
+}
+
+.pquien3 {
+    color: white;
+    font-size: 20px;
+}
+
+
+#introproyectos a {
+    background-color: #f18dcc;
+    border: none;
+    border-radius: 100px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 30px;
+    padding-right: 30px;
+    font-size: 20px;
+    color: #471967;
+    font-weight: bold;
+}
+
+
+.titulofranja {
+    font-size: 100px;
+    color: #eed3ff;
+}
+
+#franja {
+    background-color: #471967;
+    padding: 20px;
+}
+
+#branding {
+    background-color: #ce5aca;
+    padding: 60px;
+}
+
+.infrios {
+    height: 550px;
+    width: auto;
+}
+
+.manual {
+    height: 260px;
+    width: auto;
+}
+
+#editorial {
+    background-color: #ce5aca;
+    padding: 60px;
+}
+
+.revista {
+    height: 500px;
+    width: auto;
+}
+
+.libro {
+    height: 500px;
+    width: auto;
+}
+
+#ilustracion {
+    background-color: #ce5aca;
+    padding: 60px;
+}
+
+.limones {
+    height: 500px;
+    width: auto;
+
+}
+
+.franjitas {
+    background-color: #eed3ff;
+}
+
+#edicion {
+    background-color: #ce5aca;
+    padding: 60px;
+}
+
+#footer3 {
+    padding-top: 40px;
+    padding-bottom: 30px;
+    background-color:#f18dcc !important;
+}
